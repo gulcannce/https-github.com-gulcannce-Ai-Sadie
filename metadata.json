@@ -1,0 +1,6 @@
+{
+  "name": "Sadie - Personal AI Companion",
+  "description": "A highly polished personal AI assistant website and active workspace featuring real-time AI chat, smart scheduler, task management, customized news feed, and audio synthesis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
